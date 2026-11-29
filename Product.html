@@ -1,0 +1,324 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monstera Deliciosa | Blooming Oasis</title>
+
+  <!-- GOOGLE FONTS START -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <!-- GOOGLE FONTS END -->
+
+  <!-- BOOTSTRAP ICONS (icons only) START -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- BOOTSTRAP ICONS END -->
+
+  <!-- TAILWIND CSS v4 START -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-leaf: #2f5d3a;
+      --color-leaf-dark: #1f4128;
+      --color-moss: #8fbf7f;
+      --color-cream: #faf6ec;
+      --color-peach: #f6d5bd;
+      --color-ink: #1d2a21;
+      --font-heading: "Playfair Display", serif;
+      --font-body: "Inter", sans-serif;
+    }
+  </style>
+  <!-- TAILWIND CSS v4 END -->
+
+  <!-- EXTERNAL CSS START -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- EXTERNAL CSS END -->
+</head>
+
+<body class="font-body bg-cream text-ink">
+
+  <!-- NAVBAR START -->
+  <header class="bg-leaf text-cream sticky top-0 z-50 shadow-md">
+    <nav class="w-full flex items-stretch justify-between">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-2 px-6 py-4 font-heading text-2xl font-bold hover:bg-leaf-dark transition">
+        <i class="bi bi-flower1"></i> Blooming Oasis
+      </a>
+
+      <!-- Desktop menu: links share the full width -->
+      <ul class="hidden md:flex flex-1 items-stretch">
+        <li class="flex-1"><a href="index.html" class="nav-link block h-full text-center px-4 py-5 font-medium hover:bg-moss hover:text-ink transition">Home</a></li>
+        <li class="flex-1"><a href="product.html" aria-current="page" class="nav-link block h-full text-center px-4 py-5 font-medium hover:bg-moss hover:text-ink transition">Product</a></li>
+        <li class="flex-1"><a href="about.html" class="nav-link block h-full text-center px-4 py-5 font-medium hover:bg-moss hover:text-ink transition">About Us</a></li>
+        <li class="flex-1"><a href="contact.html" class="nav-link block h-full text-center px-4 py-5 font-medium hover:bg-moss hover:text-ink transition">Contact Us</a></li>
+      </ul>
+
+      <!-- Mobile menu button -->
+      <button id="menu-btn" class="md:hidden px-6 text-3xl" aria-label="Toggle menu">
+        <i class="bi bi-list"></i>
+      </button>
+    </nav>
+
+    <!-- Mobile menu list (hidden until the button is clicked) -->
+    <ul id="mobile-menu" class="hidden md:hidden border-t border-moss">
+      <li><a href="index.html" class="nav-link block px-6 py-3 hover:bg-moss hover:text-ink transition">Home</a></li>
+      <li><a href="product.html" aria-current="page" class="nav-link block px-6 py-3 hover:bg-moss hover:text-ink transition">Product</a></li>
+      <li><a href="about.html" class="nav-link block px-6 py-3 hover:bg-moss hover:text-ink transition">About Us</a></li>
+      <li><a href="contact.html" class="nav-link block px-6 py-3 hover:bg-moss hover:text-ink transition">Contact Us</a></li>
+    </ul>
+  </header>
+  <!-- NAVBAR END -->
+
+
+  <main>
+
+    <!-- PAGE BANNER START -->
+    <section class="bg-peach py-14 text-center px-6">
+      <h1 class="font-heading text-4xl md:text-5xl font-bold text-leaf-dark">Monstera Deliciosa</h1>
+      <p class="mt-3 text-lg">The iconic Swiss cheese plant, loved for its big glossy leaves.</p>
+    </section>
+    <!-- PAGE BANNER END -->
+
+
+    <!-- MONSTERA VIDEO SECTION START -->
+         <section class="max-w-6xl mx-auto px-6 py-14 grid gap-10 lg:grid-cols-2 items-center">
+      <!-- Put your own video at videos/monstera.mp4. The poster image shows until the video plays -->
+      <video controls poster="https://placehold.co/800x450/2f5d3a/faf6ec?text=Monstera+Growth+Video" class="w-full rounded-3xl shadow-lg">
+        <source src="videos/monstera.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <div>
+        <h2 class="font-heading text-3xl font-bold text-leaf-dark mb-4">Watch Your Monstera Grow</h2>
+        <p class="mb-5">A short video of the growth stages and a simple care routine.</p>
+        <ul class="space-y-3">
+          <li><i class="bi bi-1-circle-fill text-leaf"></i> <strong>Baby leaf:</strong> small, heart-shaped, no splits yet.</li>
+          <li><i class="bi bi-2-circle-fill text-leaf"></i> <strong>Young plant:</strong> bigger leaves with the first small cuts.</li>
+          <li><i class="bi bi-3-circle-fill text-leaf"></i> <strong>Mature plant:</strong> large leaves with deep splits and holes.</li>
+        </ul>
+      </div>
+    </section>
+    <!-- MONSTERA VIDEO SECTION END -->
+
+
+    <!-- PRODUCT DETAILS SECTION START -->
+      <section class="bg-white py-14">
+      <div class="max-w-6xl mx-auto px-6">
+
+        <!-- Plant size options -->
+        <h2 class="font-heading text-3xl font-bold text-leaf-dark text-center mb-8">Choose Your Size</h2>
+        <div class="grid gap-6 md:grid-cols-3 mb-14">
+          <div class="bg-cream rounded-2xl p-6 text-center shadow">
+            <i class="bi bi-flower3 text-3xl text-leaf"></i>
+            <h3 class="font-heading text-xl font-bold mt-2">Small</h3>
+            <p class="text-sm mt-1">About 30 cm tall, in a 12 cm pot</p>
+            <p class="font-semibold text-leaf mt-2">$34.00</p>
+          </div>
+          <div class="bg-cream rounded-2xl p-6 text-center shadow">
+            <i class="bi bi-flower2 text-4xl text-leaf"></i>
+            <h3 class="font-heading text-xl font-bold mt-2">Medium</h3>
+            <p class="text-sm mt-1">About 60 cm tall, in a 18 cm pot</p>
+            <p class="font-semibold text-leaf mt-2">$54.00</p>
+          </div>
+          <div class="bg-cream rounded-2xl p-6 text-center shadow">
+            <i class="bi bi-tree text-5xl text-leaf"></i>
+            <h3 class="font-heading text-xl font-bold mt-2">Large</h3>
+            <p class="text-sm mt-1">About 90 cm tall, in a 24 cm pot</p>
+            <p class="font-semibold text-leaf mt-2">$89.00</p>
+          </div>
+        </div>
+
+        <!-- Care information cards -->
+        <h2 class="font-heading text-3xl font-bold text-leaf-dark text-center mb-8">Care Information</h2>
+        <div class="grid gap-6 md:grid-cols-2">
+
+          <div class="bg-cream rounded-2xl p-6 shadow">
+            <h3 class="font-heading text-xl font-bold mb-2"><i class="bi bi-brightness-high text-leaf"></i> Light</h3>
+            <p>Loves bright, indirect light near a window. It can handle medium light but grows slower. Avoid harsh direct sun, which can burn the leaves.</p>
+          </div>
+
+          <div class="bg-cream rounded-2xl p-6 shadow">
+            <h3 class="font-heading text-xl font-bold mb-2"><i class="bi bi-droplet-half text-leaf"></i> Watering</h3>
+            <p>Water every 1 to 2 weeks, when the top 2 inches of soil feel dry. Water less in winter. Yellow leaves usually mean too much water.</p>
+          </div>
+
+          <!-- Toxicity box is highlighted because it matters for pet owners -->
+          <div class="bg-peach rounded-2xl p-6 shadow border-2 border-leaf">
+            <h3 class="font-heading text-xl font-bold mb-2"><i class="bi bi-exclamation-triangle-fill text-leaf-dark"></i> Toxicity Level: Moderate</h3>
+            <p>Monstera is <strong>toxic to cats and dogs</strong> if chewed. It can cause mouth irritation, drooling and vomiting. Keep it out of reach of pets and small children, and call your vet if your pet eats a leaf.</p>
+          </div>
+
+          <div class="bg-cream rounded-2xl p-6 shadow">
+            <h3 class="font-heading text-xl font-bold mb-2"><i class="bi bi-box-seam text-leaf"></i> Repotting</h3>
+            <p>Repot every 1 to 2 years in spring, or when roots come out of the drainage hole. Choose a pot 2 inches wider with drainage holes, and use a loose, well-draining potting mix.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- PRODUCT DETAILS SECTION END -->
+
+
+    <!-- ADD TO CART SECTION START -->
+       <section id="add-to-cart" class="max-w-3xl mx-auto px-6 py-16">
+      <h2 class="font-heading text-3xl font-bold text-leaf-dark text-center mb-8">Add to Cart</h2>
+
+      <div class="bg-white rounded-3xl shadow-xl p-6 md:p-10 space-y-8">
+
+        <!-- Size options -->
+        <fieldset>
+          <legend class="font-heading text-xl font-bold text-leaf-dark mb-3">1. Plant size</legend>
+          <div class="grid gap-3 sm:grid-cols-3">
+            <label class="cursor-pointer border-2 border-leaf rounded-xl px-4 py-3 text-center hover:bg-moss transition has-checked:bg-leaf has-checked:text-cream">
+              <input type="radio" name="size" value="Small" data-price="34" class="sr-only"> Small<br><span class="text-sm">$34</span>
+            </label>
+            <label class="cursor-pointer border-2 border-leaf rounded-xl px-4 py-3 text-center hover:bg-moss transition has-checked:bg-leaf has-checked:text-cream">
+              <input type="radio" name="size" value="Medium" data-price="54" class="sr-only" checked> Medium<br><span class="text-sm">$54</span>
+            </label>
+            <label class="cursor-pointer border-2 border-leaf rounded-xl px-4 py-3 text-center hover:bg-moss transition has-checked:bg-leaf has-checked:text-cream">
+              <input type="radio" name="size" value="Large" data-price="89" class="sr-only"> Large<br><span class="text-sm">$89</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Pot add-on options -->
+        <fieldset>
+          <legend class="font-heading text-xl font-bold text-leaf-dark mb-3">2. Plant pot (optional)</legend>
+          <div class="grid gap-3 sm:grid-cols-3">
+            <label class="cursor-pointer border-2 border-leaf rounded-xl px-4 py-3 text-center hover:bg-moss transition has-checked:bg-leaf has-checked:text-cream">
+              <input type="radio" name="pot" value="No pot" data-price="0" class="sr-only" checked> No pot<br><span class="text-sm">+$0</span>
+            </label>
+            <label class="cursor-pointer border-2 border-leaf rounded-xl px-4 py-3 text-center hover:bg-moss transition has-checked:bg-leaf has-checked:text-cream">
+              <input type="radio" name="pot" value="Terracotta pot" data-price="8" class="sr-only"> Terracotta pot<br><span class="text-sm">+$8</span>
+            </label>
+            <label class="cursor-pointer border-2 border-leaf rounded-xl px-4 py-3 text-center hover:bg-moss transition has-checked:bg-leaf has-checked:text-cream">
+              <input type="radio" name="pot" value="Ceramic pot" data-price="14" class="sr-only"> Ceramic pot<br><span class="text-sm">+$14</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Stand add-on option -->
+        <fieldset>
+          <legend class="font-heading text-xl font-bold text-leaf-dark mb-3">3. Plant stand (optional)</legend>
+          <label class="cursor-pointer border-2 border-leaf rounded-xl px-4 py-3 flex items-center justify-between hover:bg-moss transition has-checked:bg-leaf has-checked:text-cream">
+            <span><i class="bi bi-layers"></i> Bamboo plant stand</span>
+            <span class="flex items-center gap-3">+$16 <input type="checkbox" id="stand-option" data-price="16" class="w-5 h-5"></span>
+          </label>
+        </fieldset>
+
+        <!-- Order summary and button -->
+        <div class="border-t border-moss pt-6">
+          <p id="cart-summary" class="mb-2"></p>
+          <p class="text-2xl font-bold text-leaf-dark mb-5">Total: $<span id="cart-total">54</span></p>
+          <button id="add-to-cart-btn" type="button" class="w-full bg-leaf text-cream px-6 py-3 rounded-full font-semibold hover:bg-leaf-dark transition"><i class="bi bi-cart-plus"></i> Add to Cart</button>
+          <!-- Message shown after clicking the button -->
+          <p id="cart-message" class="hidden mt-4 bg-moss text-ink rounded-xl px-4 py-3 text-center font-medium"></p>
+        </div>
+
+      </div>
+    </section>
+    <!-- ADD TO CART SECTION END -->
+
+
+    <!-- PLANT PARENT TIPS SECTION START -->
+      <section id="tips" class="bg-peach py-16">
+      <div class="max-w-5xl mx-auto px-6">
+        <h2 class="font-heading text-3xl md:text-4xl font-bold text-leaf-dark text-center mb-3">Plant Parent Tips</h2>
+        <p class="text-center mb-10">Share your own Monstera care experience and photo with other plant parents.</p>
+
+        <div class="grid gap-8 lg:grid-cols-2">
+
+          <!-- Share your tip form -->
+          <form id="tip-form" class="bg-cream rounded-3xl p-6 shadow space-y-4 self-start">
+            <h3 class="font-heading text-xl font-bold text-leaf-dark">Share Your Tip</h3>
+            <div>
+              <label for="tip-name" class="block font-medium mb-1">Your name</label>
+              <input type="text" id="tip-name" required class="w-full border-2 border-leaf rounded-xl px-4 py-2 bg-white">
+            </div>
+            <div>
+              <label for="tip-text" class="block font-medium mb-1">Your care tip</label>
+              <textarea id="tip-text" rows="4" required class="w-full border-2 border-leaf rounded-xl px-4 py-2 bg-white"></textarea>
+            </div>
+            <div>
+              <label for="tip-photo" class="block font-medium mb-1">Photo (optional)</label>
+              <input type="file" id="tip-photo" accept="image/*" class="w-full">
+            </div>
+            <button type="submit" class="bg-leaf text-cream px-6 py-3 rounded-full font-semibold hover:bg-leaf-dark transition">Post My Tip</button>
+          </form>
+
+          <!-- List of tips: new tips are added at the top by product.js -->
+          <div id="tips-list" class="space-y-5">
+
+            <!-- Sample tip 1 -->
+            <article class="bg-cream rounded-2xl p-5 shadow">
+              <img src="https://placehold.co/500x250/8fbf7f/1d2a21?text=Maya%27s+Monstera" alt="Maya's Monstera" class="w-full rounded-xl mb-3">
+              <p>"I rotate my Monstera every week and it grows evenly. A moss pole helped it climb and get bigger leaves!"</p>
+              <p class="font-semibold text-leaf mt-2">Maya, plant parent</p>
+            </article>
+
+            <!-- Sample tip 2 -->
+            <article class="bg-cream rounded-2xl p-5 shadow">
+              <p>"I water mine only when the soil is dry two inches down. No more yellow leaves since I started doing this."</p>
+              <p class="font-semibold text-leaf mt-2">Rafi, plant parent</p>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PLANT PARENT TIPS SECTION END -->
+
+  </main>
+
+
+  <!-- FOOTER START -->
+  <footer class="bg-leaf-dark text-cream">
+
+    <!-- Current date and time -->
+    <div class="bg-leaf text-center py-3 text-sm">
+      <i class="bi bi-clock"></i> <span id="datetime"></span>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6 py-10 grid gap-8 md:grid-cols-3">
+      <!-- About blurb -->
+      <div>
+        <h3 class="font-heading text-xl mb-3">Blooming Oasis</h3>
+        <p class="text-sm opacity-90">Bringing nature indoors with healthy plants, eco-friendly packaging and friendly care advice.</p>
+      </div>
+
+      <!-- Quick links -->
+      <div>
+        <h3 class="font-heading text-xl mb-3">Quick Links</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html" class="hover:text-moss transition">Home</a></li>
+          <li><a href="product.html" class="hover:text-moss transition">Product</a></li>
+          <li><a href="about.html" class="hover:text-moss transition">About Us</a></li>
+          <li><a href="contact.html" class="hover:text-moss transition">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Social media links (external, open in a new tab) -->
+      <div>
+        <h3 class="font-heading text-xl mb-3">Follow Us</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="hover:text-moss transition"><i class="bi bi-instagram"></i> Instagram: daily plant care tips</a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="hover:text-moss transition"><i class="bi bi-youtube"></i> YouTube: behind-the-scenes</a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="hover:text-moss transition"><i class="bi bi-facebook"></i> Facebook: plant parent community</a></li>
+          <li><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" class="hover:text-moss transition"><i class="bi bi-pinterest"></i> Pinterest: styling ideas</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="text-center text-xs py-4 border-t border-leaf">&copy; 2026 Blooming Oasis. All rights reserved.</p>
+  </footer>
+  <!-- FOOTER END -->
+
+
+  <!-- SCRIPTS START -->
+  <script src="js/main.js"></script>
+    <script src="js/product.js"></script>
+  <!-- SCRIPTS END -->
+
+</body>
+</html>
