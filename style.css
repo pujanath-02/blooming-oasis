@@ -1,0 +1,27 @@
+/* The list itself: no bullets, centered, limited width */
+.team-list {
+  list-style: none;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* Each member: background color, border and rounded corners */
+.team-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  background-color: #f6d5bd;      /* background color */
+  border: 2px solid #2f5d3a;      /* border */
+  border-radius: 14px;            /* radius */
+  padding: 14px 22px;
+  margin-bottom: 12px;
+  transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+/* Hover effect: darker background, light text, small move to the right */
+.team-list li:hover {
+  background-color: #2f5d3a;
+  color: #faf6ec;
+  transform: translateX(8px);
+}
